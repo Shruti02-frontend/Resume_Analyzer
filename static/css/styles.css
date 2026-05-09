@@ -1,0 +1,66 @@
+/* static/css/styles.css */
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.card {
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.progress-bar {
+    transition: width 0.5s ease;
+    font-weight: bold;
+}
+
+.badge {
+    font-size: 0.9rem;
+}
+
+
+
+/* #chatPanel {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+}
+
+#chatPanel:not(.d-none) {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+} */
+
+/* Chat panel base styles (visible) */
+#chatPanel {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* Hidden state */
+#chatPanel.hidden {
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+}
+
+/* Crucial for toggling the chat */
+.hidden {
+    display: none !important;
+}
+
+#chatPanel {
+    display: flex;
+    flex-direction: column;
+    transition: all 0.2s ease-in-out;
+}
+
+#chatMessages {
+    scrollbar-width: thin;
+}
